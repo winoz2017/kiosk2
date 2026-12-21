@@ -1,0 +1,45 @@
+# 경로는 프로젝트 루트를 기준으로 한다.
+[pipeline]
+name = "image-to-html"
+version = "3.1.0"
+skill_root = ".agents/skills"
+state_file = "docs/pipeline/state.json"
+default_mode = "full"
+stop_on_failure = true
+
+[inputs]
+source_images = ["img/전체보기.png"]
+locale = "ko-KR"
+preview_viewports = [{name="kiosk", width=1080, height=1920}, {name="desktop", width=1440, height=900}, {name="mobile", width=390, height=844}]
+
+[[steps]]
+id = "S01"
+skill = "collect-design-reference"
+depends_on = []
+requires = ["$source_images"]
+produces = ["docs/research/evidence.json", "docs/research/screen-inventory.json"]
+validation = "이미지 열람, 크기와 해시, 화면 경계 및 고유 ID 확인"
+
+[[steps]]
+id = "S02"
+skill = "analyze-user-flow"
+depends_on = ["S01"]
+requires = ["$source_images", "docs/research/evidence.json", "docs/research/screen-inventory.json"]
+produces = ["docs/research/reference-analysis.md", "docs/ux/user-flow.md", "docs/ux/screen-flow.json"]
+validation = "화면 구성과 시각적 특징 분석, 관찰과 제안 구분, 전환 대상 검증"
+
+[[steps]]
+id = "S03"
+skill = "create-requirements"
+depends_on = ["S01", "S02"]
+requires = ["docs/research/screen-inventory.json", "docs/research/reference-analysis.md", "docs/ux/user-flow.md", "docs/ux/screen-flow.json"]
+produces = ["docs/requirements.md"]
+validation = "요구 ID 고유성, 화면과 전환의 누락 여부, 근거 구분과 인수 기준 검증"
+
+[[steps]]
+id = "S04"
+skill = "create-html-sample"
+depends_on = ["S02", "S03"]
+requires = ["$source_images", "docs/requirements.md", "docs/research/reference-analysis.md", "docs/ux/user-flow.md", "docs/ux/screen-flow.json"]
+produces = ["sample/index.html", "sample/styles.css", "sample/app.js"]
+validation = "요구사항별 인수 기준과 로컬 브라우저에서의 화면 배치, 접근성, 주요 동작과 콘솔 오류 확인"

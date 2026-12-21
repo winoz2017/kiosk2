@@ -1,0 +1,128 @@
+{
+  "start": "K01",
+  "end": "K12",
+  "screens": [
+    "K01",
+    "K02",
+    "K03",
+    "K04",
+    "K05",
+    "K06",
+    "K07",
+    "K08",
+    "K09",
+    "K10",
+    "K11",
+    "K12"
+  ],
+  "transitions": [
+    {
+      "source": "K01",
+      "target": "K02",
+      "event": "커피 탭에서 카페라떼 선택",
+      "status": "inferred"
+    },
+    {
+      "source": "K02",
+      "target": "K03",
+      "event": "ICED",
+      "status": "inferred"
+    },
+    {
+      "source": "K03",
+      "target": "K04",
+      "event": "선택완료",
+      "status": "inferred"
+    },
+    {
+      "source": "K04",
+      "target": "K05",
+      "event": "결제하기",
+      "status": "inferred"
+    },
+    {
+      "source": "K05",
+      "target": "K06",
+      "event": "다음",
+      "status": "inferred"
+    },
+    {
+      "source": "K06",
+      "target": "K07",
+      "event": "휴대폰번호 조회",
+      "status": "inferred"
+    },
+    {
+      "source": "K07",
+      "target": "K08",
+      "event": "가상 숫자 8자리 입력",
+      "status": "inferred"
+    },
+    {
+      "source": "K08",
+      "target": "K09",
+      "event": "선택완료 후 모의 조회",
+      "status": "inferred"
+    },
+    {
+      "source": "K09",
+      "target": "K10",
+      "event": "다음",
+      "status": "inferred"
+    },
+    {
+      "source": "K10",
+      "target": "K11",
+      "event": "카드 선택",
+      "status": "inferred"
+    },
+    {
+      "source": "K11",
+      "target": "K12",
+      "event": "모의 승인 성공",
+      "status": "inferred"
+    },
+    {
+      "source": "K02",
+      "target": "K01",
+      "event": "취소",
+      "status": "proposed"
+    },
+    {
+      "source": "K03",
+      "target": "K01",
+      "event": "취소",
+      "status": "proposed"
+    },
+    {
+      "source": "K07",
+      "target": "K06",
+      "event": "취소",
+      "status": "proposed"
+    },
+    {
+      "source": "K08",
+      "target": "K06",
+      "event": "취소",
+      "status": "proposed"
+    },
+    {
+      "source": "K06",
+      "target": "K10",
+      "event": "적립 생략",
+      "status": "proposed"
+    },
+    {
+      "source": "K11",
+      "target": "K10",
+      "event": "실패 확인 후 재선택",
+      "status": "proposed"
+    },
+    {
+      "source": "K12",
+      "target": "K01",
+      "event": "출력 여부 결정 후 초기화",
+      "status": "proposed"
+    }
+  ]
+}

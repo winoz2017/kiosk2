@@ -1,0 +1,80 @@
+{
+  "version": "3.1.0",
+  "steps": {
+    "S01": {
+      "status": "succeeded",
+      "inputs": {
+        "img/전체보기.png": "7ae2ff1665779879a374dc21bf9d06b1ad7023a90516fd15e5c48c9c11c89f4e"
+      },
+      "outputs": {
+        "docs/research/evidence.json": "b02c7add4b5101289c69e9245cfe66d97b9007228ee1a3f076b78a29d5d2fe22",
+        "docs/research/screen-inventory.json": "849e709dcfd0cf0c87de868882289bb9d7c113633e6bdf3a6e40e341e74605fd"
+      },
+      "contractHash": "3548eaa4afc19310161bcd6d7b50c903c11af29b2570efd8134cdebe9db23adf",
+      "skillHash": "99774290574d07500c3a36f75ffff48b73d152fea9fd429356116705ec8e469c",
+      "validation": "원본 1426×844 열람 및 SHA-256 확인, 6열 2행 화면 12개 경계와 고유 ID 검증",
+      "verifiedAt": "2026-12-21T10:31:37.803791+09:00"
+    },
+    "S02": {
+      "status": "succeeded",
+      "inputs": {
+        "img/전체보기.png": "7ae2ff1665779879a374dc21bf9d06b1ad7023a90516fd15e5c48c9c11c89f4e",
+        "docs/research/evidence.json": "b02c7add4b5101289c69e9245cfe66d97b9007228ee1a3f076b78a29d5d2fe22",
+        "docs/research/screen-inventory.json": "849e709dcfd0cf0c87de868882289bb9d7c113633e6bdf3a6e40e341e74605fd"
+      },
+      "outputs": {
+        "docs/research/reference-analysis.md": "99d31ebd317709262fd57f9b21e252a4d40b242713f5116da8ee220d7b9fdc66",
+        "docs/ux/user-flow.md": "0c2d69ebb0a533ab290d0292a21a4d9b22fdba19d4b0133e57d089e691d6f11f",
+        "docs/ux/screen-flow.json": "d8a36adfa572f215ade17e223dc943d941440fbd5ee57e153496ca2b44872f88"
+      },
+      "contractHash": "3548eaa4afc19310161bcd6d7b50c903c11af29b2570efd8134cdebe9db23adf",
+      "skillHash": "1e4df5c723bf105d08c9a45e9d56ce8dfc2451978255381acd1b4b2ec27af07e",
+      "validation": "화면 12개의 배치·상태와 시작 및 종료 대조, 기본 경로 11개 및 대체 경로 7개 연결 검증",
+      "verifiedAt": "2026-12-21T10:31:37.805534+09:00"
+    },
+    "S03": {
+      "status": "succeeded",
+      "inputs": {
+        "docs/research/screen-inventory.json": "849e709dcfd0cf0c87de868882289bb9d7c113633e6bdf3a6e40e341e74605fd",
+        "docs/research/reference-analysis.md": "99d31ebd317709262fd57f9b21e252a4d40b242713f5116da8ee220d7b9fdc66",
+        "docs/ux/user-flow.md": "0c2d69ebb0a533ab290d0292a21a4d9b22fdba19d4b0133e57d089e691d6f11f",
+        "docs/ux/screen-flow.json": "d8a36adfa572f215ade17e223dc943d941440fbd5ee57e153496ca2b44872f88",
+        "$user_requirements": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "outputs": {
+        "docs/requirements.md": "83066b5fcd6efad2c9f15fcd917d4c16e14bcf1cc66a9e6d6fa184c5d4f251a0"
+      },
+      "contractHash": "3548eaa4afc19310161bcd6d7b50c903c11af29b2570efd8134cdebe9db23adf",
+      "skillHash": "733f3cef0163d085fa80862793ae5f1135657820ef4e62d32e595d77c6008d0d",
+      "validation": "기능 16개와 비기능 4개 고유 ID 및 인수 기준 대조, 화면 12개와 전환 18개의 방향·근거 확인",
+      "verifiedAt": "2026-12-21T10:31:37.807309+09:00"
+    },
+    "S04": {
+      "inputs": {
+        "img/전체보기.png": "7ae2ff1665779879a374dc21bf9d06b1ad7023a90516fd15e5c48c9c11c89f4e",
+        "docs/requirements.md": "83066b5fcd6efad2c9f15fcd917d4c16e14bcf1cc66a9e6d6fa184c5d4f251a0",
+        "docs/research/reference-analysis.md": "99d31ebd317709262fd57f9b21e252a4d40b242713f5116da8ee220d7b9fdc66",
+        "docs/ux/user-flow.md": "0c2d69ebb0a533ab290d0292a21a4d9b22fdba19d4b0133e57d089e691d6f11f",
+        "docs/ux/screen-flow.json": "d8a36adfa572f215ade17e223dc943d941440fbd5ee57e153496ca2b44872f88"
+      },
+      "outputs": {
+        "sample/index.html": "99193a766f0255752a2729f77b36b6136e9cbf41a2dec3e441e3c7c1d779bca5",
+        "sample/styles.css": "51b66fe8767f3515d2486531cb9179d574479739202422d326e8f12cb16423b0",
+        "sample/app.js": "906e02f3460525fc453ba6b9abed82b653e483f76accd7ac14a4a3b2b25b0bbe"
+      },
+      "skillHash": "3fc384cfd974454fb318bbdb2fdf90c365cc60c49705df72bb874aebb7212f16",
+      "contractHash": "3548eaa4afc19310161bcd6d7b50c903c11af29b2570efd8134cdebe9db23adf",
+      "status": "succeeded",
+      "verifiedAt": "2026-12-21T11:05:51.437069+09:00",
+      "validation": "Chrome 오프라인 터치 테스트 1080×1920, 1440×900, 390×844 통과. 콘솔 오류 없음",
+      "checks": {
+        "FR-001~005": "티 2,500원에서 ICED 카페라떼 추가 후 두 품목과 5,400원, 주문 확인과 적립 진입",
+        "FR-006~009": "010 뒤 4+4 마스킹, 스탬프 8개 및 쿠폰 0개 출력과 결제 이동",
+        "FR-010~011": "카드 안내, 모의 승인, 영수증 확인 창",
+        "FR-012~015": "선택 전후와 입력 전후 취소, 적립 생략, 실패 후 재선택",
+        "FR-016": "미출력과 미리보기 종료 후 주문 초기화",
+        "NFR-001~004": "로컬 파일 오프라인, 화면 너비와 모달 넘침 검사, Tab 포커스와 터치, 외부 요청 없음 및 입력 개수만 보관"
+      }
+    }
+  }
+}
